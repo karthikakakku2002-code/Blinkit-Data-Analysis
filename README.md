@@ -1,2 +1,2 @@
 # Blinkit-Data-Analysis
-Exploratory Data Analysis (EDA) on Blinkit sales data using Python, Pandas, Matplotlib, and Seaborn with meaningful visualizations and insights.
+Exploratory Data Analysis (EDA) on Blinkit sales data using Python, Pandas, Matplotlib, and Seaborn with meaningful visualizations and insights.The main objective of this project is to identify patterns in sales, product categories, outlet performance, and customer preferences. Various visualizations such as bar charts, pie charts, line plots, and heatmaps are used to present the findings in a clear and interactive way.
